@@ -1,10 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://d0walerpqg7ue"]
+[gd_scene format=3 uid="uid://d0walerpqg7ue"]
 
 [ext_resource type="Texture2D" uid="uid://cbw62jssel8xs" path="res://background/forest/forest_short.png" id="7_tnasm"]
 
-[node name="level_0" type="Node2D"]
+[node name="level_0" type="Node2D" unique_id=217494891]
 
-[node name="ForestShort" type="Sprite2D" parent="."]
+[node name="ForestShort" type="Sprite2D" parent="." unique_id=1530057015]
 position = Vector2(2.08165e-12, 2.08165e-12)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("7_tnasm")

@@ -1,10 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://byg88phwgsknr"]
+[gd_scene format=3 uid="uid://byg88phwgsknr"]
 
 [ext_resource type="Texture2D" uid="uid://w6fqe64hnc48" path="res://background/forest/forest_long.png" id="3_jhhoq"]
 
-[node name="level_0" type="Node2D"]
+[node name="level_0" type="Node2D" unique_id=1664340672]
 
-[node name="ForestLong" type="Sprite2D" parent="."]
+[node name="ForestLong" type="Sprite2D" parent="." unique_id=340371914]
 z_index = -4
 position = Vector2(2.08165e-12, 2.08165e-12)
 scale = Vector2(0.8, 0.8)

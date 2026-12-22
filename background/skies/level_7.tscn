@@ -1,10 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://bttjg1mivckqp"]
+[gd_scene format=3 uid="uid://bttjg1mivckqp"]
 
 [ext_resource type="Texture2D" uid="uid://bc5keaxw7kl74" path="res://background/skies/sky_moon.png" id="8_glnep"]
 
-[node name="level_0" type="Node2D"]
+[node name="level_0" type="Node2D" unique_id=1275289045]
 
-[node name="SkyMoon" type="Sprite2D" parent="."]
+[node name="SkyMoon" type="Sprite2D" parent="." unique_id=2132758948]
 z_index = -7
 position = Vector2(2.08165e-12, 2.08165e-12)
 scale = Vector2(0.8, 0.8)

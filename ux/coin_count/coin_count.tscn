@@ -1,13 +1,13 @@
-[gd_scene load_steps=4 format=3 uid="uid://b8onflqa3p5wa"]
+[gd_scene format=3 uid="uid://b8onflqa3p5wa"]
 
 [ext_resource type="Script" uid="uid://b4pokht6weppj" path="res://ux/coin_count/coin_count.gd" id="1_xp2p6"]
 [ext_resource type="FontFile" uid="uid://bdl2dgv4b7dt0" path="res://ux/joystix.otf" id="2_ijfck"]
 [ext_resource type="PackedScene" uid="uid://bmtmb6os04u7c" path="res://coin/coin.tscn" id="3_sgcro"]
 
-[node name="coin_count" type="Node2D"]
+[node name="coin_count" type="Node2D" unique_id=1109630440]
 script = ExtResource("1_xp2p6")
 
-[node name="coin_count_text" type="RichTextLabel" parent="."]
+[node name="coin_count_text" type="RichTextLabel" parent="." unique_id=2073009198]
 z_index = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -29,7 +29,7 @@ text = "0"
 fit_content = true
 scroll_active = false
 
-[node name="Coin" parent="." instance=ExtResource("3_sgcro")]
+[node name="Coin" parent="." unique_id=1486458337 instance=ExtResource("3_sgcro")]
 z_index = 1
 position = Vector2(80, 120)
 scale = Vector2(6, 6)

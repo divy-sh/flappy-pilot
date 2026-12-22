@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://b30323hb3ua76"]
+[gd_scene format=3 uid="uid://b30323hb3ua76"]
 
 [ext_resource type="Script" uid="uid://bls5mdbeyi7k0" path="res://plane/plane.gd" id="1_2jreg"]
 [ext_resource type="PackedScene" uid="uid://cl11dkob1ilac" path="res://plane/explosion/explosion.tscn" id="3_640sx"]
@@ -8,32 +8,32 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_dfq3w"]
 radius = 60.0187
 
-[node name="plane" type="RigidBody2D"]
+[node name="plane" type="RigidBody2D" unique_id=28677817]
 mass = 50.0
 gravity_scale = 6.0
 contact_monitor = true
 max_contacts_reported = 1
 script = ExtResource("1_2jreg")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1508520922]
 position = Vector2(159, 864.5)
 scale = Vector2(1.4, 1)
 shape = SubResource("CircleShape2D_dfq3w")
 
-[node name="sprite" type="Sprite2D" parent="."]
+[node name="sprite" type="Sprite2D" parent="." unique_id=973179010]
 position = Vector2(158, 861)
 scale = Vector2(0.2, 0.2)
 
-[node name="Explosion" parent="." instance=ExtResource("3_640sx")]
+[node name="Explosion" parent="." unique_id=2121449251 instance=ExtResource("3_640sx")]
 visible = false
 position = Vector2(158, 861)
 autoplay = ""
 frame = 0
 frame_progress = 0.0
 
-[node name="explosion_sound" type="AudioStreamPlayer2D" parent="."]
+[node name="explosion_sound" type="AudioStreamPlayer2D" parent="." unique_id=1080365468]
 stream = ExtResource("3_lwlax")
 
-[node name="flap_sound" type="AudioStreamPlayer2D" parent="."]
+[node name="flap_sound" type="AudioStreamPlayer2D" parent="." unique_id=1151543101]
 stream = ExtResource("4_txhcx")
 pitch_scale = 2.0

@@ -1,22 +1,22 @@
-[gd_scene load_steps=5 format=3 uid="uid://baq8shsldkgck"]
+[gd_scene format=3 uid="uid://baq8shsldkgck"]
 
-[ext_resource type="Script" path="res://coin/coin.gd" id="1_qy0b1"]
+[ext_resource type="Script" uid="uid://b4lprtpe3sojb" path="res://coin/coin.gd" id="1_qy0b1"]
 [ext_resource type="PackedScene" uid="uid://bmtmb6os04u7c" path="res://coin/coin.tscn" id="1_r56ta"]
 [ext_resource type="AudioStream" uid="uid://db5030gq4cdw" path="res://coin/coin_collect.mp3" id="3_cpkud"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_d14op"]
 radius = 54.1479
 
-[node name="CoinArea" type="Area2D"]
+[node name="CoinArea" type="Area2D" unique_id=2093416420]
 script = ExtResource("1_qy0b1")
 
-[node name="Coin" parent="." instance=ExtResource("1_r56ta")]
+[node name="Coin" parent="." unique_id=1094221911 instance=ExtResource("1_r56ta")]
 scale = Vector2(8, 8)
 
-[node name="collision" type="CollisionShape2D" parent="."]
+[node name="collision" type="CollisionShape2D" parent="." unique_id=490077495]
 shape = SubResource("CircleShape2D_d14op")
 
-[node name="collect_sound" type="AudioStreamPlayer" parent="."]
+[node name="collect_sound" type="AudioStreamPlayer" parent="." unique_id=541134606]
 stream = ExtResource("3_cpkud")
 volume_db = -10.0
 pitch_scale = 1.5

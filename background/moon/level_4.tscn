@@ -1,10 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://bc8gtmm8vaqro"]
+[gd_scene format=3 uid="uid://bc8gtmm8vaqro"]
 
 [ext_resource type="Texture2D" uid="uid://b2qt2p05qxep3" path="res://background/moon/moon_earth.png" id="5_aipgc"]
 
-[node name="level_0" type="Node2D"]
+[node name="level_0" type="Node2D" unique_id=778065790]
 
-[node name="MoonEarth" type="Sprite2D" parent="."]
+[node name="MoonEarth" type="Sprite2D" parent="." unique_id=169957224]
 z_index = -4
 position = Vector2(2.08165e-12, 2.08165e-12)
 scale = Vector2(2, 2)

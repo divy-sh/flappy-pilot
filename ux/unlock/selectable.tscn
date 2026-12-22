@@ -1,17 +1,17 @@
-[gd_scene load_steps=5 format=3 uid="uid://ylo0auuj2yh"]
+[gd_scene format=3 uid="uid://ylo0auuj2yh"]
 
 [ext_resource type="Texture2D" uid="uid://c2r5n1xi8r3q" path="res://ux/assets/Box_Orange_Rounded.png" id="1_nc888"]
 [ext_resource type="FontFile" uid="uid://bdl2dgv4b7dt0" path="res://ux/joystix.otf" id="2_ik0h1"]
 [ext_resource type="Script" uid="uid://cx2yep56qq5sp" path="res://ux/unlock/selectable.gd" id="2_tpqpt"]
 [ext_resource type="Texture2D" uid="uid://b835eputvqsxp" path="res://ux/assets/ButtonText_Large_Orange_Square.png" id="5_laad1"]
 
-[node name="selectable" type="TextureRect"]
+[node name="selectable" type="TextureRect" unique_id=132516359]
 custom_minimum_size = Vector2(480, 480)
 texture = ExtResource("1_nc888")
 expand_mode = 5
 script = ExtResource("2_tpqpt")
 
-[node name="unlock" type="Button" parent="."]
+[node name="unlock" type="Button" parent="." unique_id=1066455435]
 z_index = 2
 layout_mode = 0
 offset_left = 70.0
@@ -26,14 +26,14 @@ flat = true
 icon_alignment = 1
 expand_icon = true
 
-[node name="ButtonTextLargeOrangeSquare" type="Sprite2D" parent="unlock"]
+[node name="ButtonTextLargeOrangeSquare" type="Sprite2D" parent="unlock" unique_id=244345992]
 z_index = 1
 z_as_relative = false
 position = Vector2(170, 50)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("5_laad1")
 
-[node name="name" type="RichTextLabel" parent="."]
+[node name="name" type="RichTextLabel" parent="." unique_id=1360348961]
 layout_mode = 0
 offset_left = 40.0
 offset_top = 280.0
@@ -45,7 +45,7 @@ theme_override_fonts/normal_font = ExtResource("2_ik0h1")
 theme_override_font_sizes/normal_font_size = 40
 bbcode_enabled = true
 
-[node name="image" type="TextureRect" parent="."]
+[node name="image" type="TextureRect" parent="." unique_id=1384938538]
 layout_mode = 0
 offset_left = 56.0
 offset_top = 47.0

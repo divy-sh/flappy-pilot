@@ -1,16 +1,16 @@
-[gd_scene load_steps=5 format=3 uid="uid://culi3om4tyr0g"]
+[gd_scene format=3 uid="uid://culi3om4tyr0g"]
 
 [ext_resource type="Script" uid="uid://dredvdfw2j72q" path="res://ux/game_over/game_over.gd" id="1_ed40b"]
 [ext_resource type="PackedScene" uid="uid://bhn08vt0xqtu4" path="res://ux/upgrade/upgrade.tscn" id="2_lkeig"]
 [ext_resource type="Texture2D" uid="uid://b835eputvqsxp" path="res://ux/assets/ButtonText_Large_Orange_Square.png" id="3_pegoc"]
 [ext_resource type="FontFile" uid="uid://bdl2dgv4b7dt0" path="res://ux/joystix.otf" id="3_y8q6e"]
 
-[node name="game_over" type="Node2D"]
+[node name="game_over" type="Node2D" unique_id=553327435]
 script = ExtResource("1_ed40b")
 
-[node name="score2" parent="." instance=ExtResource("2_lkeig")]
+[node name="score2" parent="." unique_id=983408356 instance=ExtResource("2_lkeig")]
 
-[node name="GameOver" type="RichTextLabel" parent="."]
+[node name="GameOver" type="RichTextLabel" parent="." unique_id=1816128424]
 offset_top = 240.0
 offset_right = 1080.0
 offset_bottom = 384.0
@@ -23,7 +23,7 @@ text = "[center] GAME OVER [center]"
 fit_content = true
 scroll_active = false
 
-[node name="score" type="RichTextLabel" parent="."]
+[node name="score" type="RichTextLabel" parent="." unique_id=315903933]
 offset_top = 600.0
 offset_right = 1080.0
 offset_bottom = 672.0
@@ -36,7 +36,7 @@ text = "[center]score: 0[center]"
 fit_content = true
 scroll_active = false
 
-[node name="restart" type="Button" parent="."]
+[node name="restart" type="Button" parent="." unique_id=1681559208]
 offset_top = 1500.0
 offset_right = 1080.0
 offset_bottom = 1680.0
@@ -51,7 +51,7 @@ flat = true
 icon_alignment = 1
 expand_icon = true
 
-[node name="mainMenu" type="Button" parent="."]
+[node name="mainMenu" type="Button" parent="." unique_id=1235797182]
 offset_top = 1700.0
 offset_right = 1080.0
 offset_bottom = 1880.0

@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://bmtmb6os04u7c"]
+[gd_scene format=3 uid="uid://bmtmb6os04u7c"]
 
 [ext_resource type="Texture2D" uid="uid://cv0sbgwjovxeq" path="res://coin/coin.png" id="1_1syf6"]
 
@@ -103,12 +103,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_lau2y")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 28.0
 }]
 
-[node name="Coin" type="AnimatedSprite2D"]
+[node name="Coin" type="AnimatedSprite2D" unique_id=1861708297]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_d2m3x")
 autoplay = "default"

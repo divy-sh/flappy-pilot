@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://bydecajk2bkxf"]
+[gd_scene format=3 uid="uid://bydecajk2bkxf"]
 
-[ext_resource type="Script" path="res://background/bg.gd" id="1_aifga"]
+[ext_resource type="Script" uid="uid://bpyfnp1qn4lm4" path="res://background/bg.gd" id="1_aifga"]
 
-[node name="bg" type="Node2D"]
+[node name="bg" type="Node2D" unique_id=1743126390]
 script = ExtResource("1_aifga")

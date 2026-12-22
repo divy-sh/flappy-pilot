@@ -1,17 +1,17 @@
-[gd_scene load_steps=5 format=3 uid="uid://cvg2b2sapbl70"]
+[gd_scene format=3 uid="uid://cvg2b2sapbl70"]
 
 [ext_resource type="Script" uid="uid://cdvigbapj4atb" path="res://ux/menu/menu.gd" id="1_j4syk"]
 [ext_resource type="FontFile" uid="uid://bdl2dgv4b7dt0" path="res://ux/joystix.otf" id="1_r65bs"]
 [ext_resource type="PackedScene" uid="uid://bhn08vt0xqtu4" path="res://ux/upgrade/upgrade.tscn" id="2_5myok"]
 [ext_resource type="Texture2D" uid="uid://b835eputvqsxp" path="res://ux/assets/ButtonText_Large_Orange_Square.png" id="3_wcgn6"]
 
-[node name="menu" type="Node2D"]
+[node name="menu" type="Node2D" unique_id=382826405]
 z_index = 1
 script = ExtResource("1_j4syk")
 
-[node name="score" parent="." instance=ExtResource("2_5myok")]
+[node name="score" parent="." unique_id=1020977339 instance=ExtResource("2_5myok")]
 
-[node name="Flappy Copter" type="RichTextLabel" parent="."]
+[node name="Flappy Copter" type="RichTextLabel" parent="." unique_id=926663913]
 offset_top = 240.0
 offset_right = 1080.0
 offset_bottom = 384.0
@@ -23,7 +23,7 @@ bbcode_enabled = true
 text = "[center] flappy pilot [/center]"
 fit_content = true
 
-[node name="play" type="Button" parent="."]
+[node name="play" type="Button" parent="." unique_id=1684103375]
 offset_top = 1500.0
 offset_right = 1080.0
 offset_bottom = 1680.0
@@ -38,7 +38,7 @@ flat = true
 icon_alignment = 1
 expand_icon = true
 
-[node name="highScores" type="Button" parent="."]
+[node name="highScores" type="Button" parent="." unique_id=1945832299]
 offset_top = 1700.0
 offset_right = 1080.0
 offset_bottom = 1880.0
@@ -53,7 +53,7 @@ flat = true
 icon_alignment = 1
 expand_icon = true
 
-[node name="unlocks" type="Button" parent="."]
+[node name="unlocks" type="Button" parent="." unique_id=1893081979]
 offset_top = 1900.0
 offset_right = 1080.0
 offset_bottom = 2080.0

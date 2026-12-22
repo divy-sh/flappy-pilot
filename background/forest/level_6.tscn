@@ -1,10 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://oax0wtvwnmvr"]
+[gd_scene format=3 uid="uid://oax0wtvwnmvr"]
 
 [ext_resource type="Texture2D" uid="uid://bio4mro7ebjq3" path="res://background/forest/forest_moon.png" id="5_sbbh1"]
 
-[node name="level_0" type="Node2D"]
+[node name="level_0" type="Node2D" unique_id=1805512922]
 
-[node name="ForestMoon" type="Sprite2D" parent="."]
+[node name="ForestMoon" type="Sprite2D" parent="." unique_id=470242462]
 z_index = -5
 position = Vector2(2.08165e-12, 2.08165e-12)
 scale = Vector2(0.8, 0.8)

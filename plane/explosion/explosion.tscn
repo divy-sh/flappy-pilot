@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://cl11dkob1ilac"]
+[gd_scene format=3 uid="uid://cl11dkob1ilac"]
 
 [ext_resource type="Texture2D" uid="uid://cxosoia6l8kds" path="res://plane/explosion/explosion.png" id="1_3a2sa"]
 
@@ -68,12 +68,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_2srqb")
 }],
-"loop": false,
+"loop": 0,
 "name": &"explosion",
 "speed": 18.0
 }]
 
-[node name="Explosion" type="AnimatedSprite2D"]
+[node name="Explosion" type="AnimatedSprite2D" unique_id=20817883]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_vt07t")
 animation = &"explosion"

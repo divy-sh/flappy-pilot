@@ -1,15 +1,15 @@
-[gd_scene load_steps=5 format=3 uid="uid://d18ihnjuj4f3l"]
+[gd_scene format=3 uid="uid://d18ihnjuj4f3l"]
 
 [ext_resource type="Script" uid="uid://beyf66t4flkgf" path="res://ux/high_score/high_score.gd" id="1_ue37i"]
 [ext_resource type="FontFile" uid="uid://bdl2dgv4b7dt0" path="res://ux/joystix.otf" id="2_kwawh"]
 [ext_resource type="Texture2D" uid="uid://c2r5n1xi8r3q" path="res://ux/assets/Box_Orange_Rounded.png" id="3_i3uqe"]
 [ext_resource type="Texture2D" uid="uid://b835eputvqsxp" path="res://ux/assets/ButtonText_Large_Orange_Square.png" id="3_y3ocs"]
 
-[node name="high_score" type="Node2D"]
+[node name="high_score" type="Node2D" unique_id=1153910594]
 z_index = 1
 script = ExtResource("1_ue37i")
 
-[node name="HighScores" type="RichTextLabel" parent="."]
+[node name="HighScores" type="RichTextLabel" parent="." unique_id=477122422]
 offset_top = 240.0
 offset_right = 1080.0
 offset_bottom = 384.0
@@ -22,7 +22,7 @@ text = "[center]high scores[/center]"
 fit_content = true
 scroll_active = false
 
-[node name="scores" type="RichTextLabel" parent="."]
+[node name="scores" type="RichTextLabel" parent="." unique_id=140896279]
 z_index = 2
 offset_left = 140.0
 offset_top = 540.0
@@ -36,7 +36,7 @@ bbcode_enabled = true
 fit_content = true
 scroll_active = false
 
-[node name="player_names" type="RichTextLabel" parent="."]
+[node name="player_names" type="RichTextLabel" parent="." unique_id=176194042]
 z_index = 2
 offset_left = 440.0
 offset_top = 540.0
@@ -50,7 +50,7 @@ bbcode_enabled = true
 fit_content = true
 scroll_active = false
 
-[node name="mainMenu" type="Button" parent="."]
+[node name="mainMenu" type="Button" parent="." unique_id=1378775683]
 offset_top = 1600.0
 offset_right = 1080.0
 offset_bottom = 1800.0
@@ -65,7 +65,7 @@ flat = true
 icon_alignment = 1
 expand_icon = true
 
-[node name="BoxOrangeRounded" type="Sprite2D" parent="."]
+[node name="BoxOrangeRounded" type="Sprite2D" parent="." unique_id=1472260914]
 position = Vector2(40, 450)
 scale = Vector2(0.66, 0.66)
 texture = ExtResource("3_i3uqe")

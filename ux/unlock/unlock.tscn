@@ -1,15 +1,15 @@
-[gd_scene load_steps=5 format=3 uid="uid://sjb4slyn5us5"]
+[gd_scene format=3 uid="uid://sjb4slyn5us5"]
 
 [ext_resource type="FontFile" uid="uid://bdl2dgv4b7dt0" path="res://ux/joystix.otf" id="2_0x1rm"]
 [ext_resource type="Texture2D" uid="uid://c2r5n1xi8r3q" path="res://ux/assets/Box_Orange_Rounded.png" id="3_2mgcx"]
 [ext_resource type="Texture2D" uid="uid://b835eputvqsxp" path="res://ux/assets/ButtonText_Large_Orange_Square.png" id="3_6wdu1"]
 [ext_resource type="Script" uid="uid://c88xdffws8frp" path="res://ux/unlock/unlock.gd" id="3_fo4fc"]
 
-[node name="unlocks" type="Node2D"]
+[node name="unlocks" type="Node2D" unique_id=1221347954]
 z_index = 1
 script = ExtResource("3_fo4fc")
 
-[node name="unlocks" type="RichTextLabel" parent="."]
+[node name="unlocks" type="RichTextLabel" parent="." unique_id=339829814]
 offset_top = 240.0
 offset_right = 1080.0
 offset_bottom = 384.0
@@ -22,7 +22,7 @@ text = "[center]unlocks[/center]"
 fit_content = true
 scroll_active = false
 
-[node name="mainMenu" type="Button" parent="."]
+[node name="mainMenu" type="Button" parent="." unique_id=136901510]
 offset_top = 1600.0
 offset_right = 1080.0
 offset_bottom = 1780.0
@@ -37,24 +37,24 @@ flat = true
 icon_alignment = 1
 expand_icon = true
 
-[node name="levels" type="ScrollContainer" parent="."]
+[node name="levels" type="ScrollContainer" parent="." unique_id=984304407]
 offset_left = 40.0
 offset_top = 380.0
 offset_right = 1040.0
 offset_bottom = 1580.0
 
-[node name="GridContainer" type="GridContainer" parent="levels"]
+[node name="GridContainer" type="GridContainer" parent="levels" unique_id=1141438146]
 layout_mode = 2
 size_flags_vertical = 6
 columns = 2
 
-[node name="levels" type="TextureRect" parent="levels/GridContainer"]
+[node name="levels" type="TextureRect" parent="levels/GridContainer" unique_id=33945139]
 custom_minimum_size = Vector2(480, 480)
 layout_mode = 2
 texture = ExtResource("3_2mgcx")
 expand_mode = 5
 
-[node name="unlock" type="Button" parent="levels/GridContainer/levels"]
+[node name="unlock" type="Button" parent="levels/GridContainer/levels" unique_id=736684862]
 z_index = 2
 layout_mode = 0
 offset_left = 70.0
@@ -70,14 +70,14 @@ flat = true
 icon_alignment = 1
 expand_icon = true
 
-[node name="ButtonTextLargeOrangeSquare" type="Sprite2D" parent="levels/GridContainer/levels/unlock"]
+[node name="ButtonTextLargeOrangeSquare" type="Sprite2D" parent="levels/GridContainer/levels/unlock" unique_id=519158466]
 z_index = 1
 z_as_relative = false
 position = Vector2(170, 50)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("3_6wdu1")
 
-[node name="image" type="TextureRect" parent="levels/GridContainer/levels"]
+[node name="image" type="TextureRect" parent="levels/GridContainer/levels" unique_id=1745583979]
 layout_mode = 0
 offset_left = 56.0
 offset_top = 47.0
@@ -85,13 +85,13 @@ offset_right = 424.0
 offset_bottom = 259.0
 expand_mode = 5
 
-[node name="vehicles" type="TextureRect" parent="levels/GridContainer"]
+[node name="vehicles" type="TextureRect" parent="levels/GridContainer" unique_id=893208970]
 custom_minimum_size = Vector2(480, 480)
 layout_mode = 2
 texture = ExtResource("3_2mgcx")
 expand_mode = 5
 
-[node name="unlock" type="Button" parent="levels/GridContainer/vehicles"]
+[node name="unlock" type="Button" parent="levels/GridContainer/vehicles" unique_id=1964114454]
 z_index = 2
 layout_mode = 0
 offset_left = 70.0
@@ -107,14 +107,14 @@ flat = true
 icon_alignment = 1
 expand_icon = true
 
-[node name="ButtonTextLargeOrangeSquare" type="Sprite2D" parent="levels/GridContainer/vehicles/unlock"]
+[node name="ButtonTextLargeOrangeSquare" type="Sprite2D" parent="levels/GridContainer/vehicles/unlock" unique_id=1316525410]
 z_index = 1
 z_as_relative = false
 position = Vector2(170, 50)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("3_6wdu1")
 
-[node name="image" type="TextureRect" parent="levels/GridContainer/vehicles"]
+[node name="image" type="TextureRect" parent="levels/GridContainer/vehicles" unique_id=64866879]
 layout_mode = 0
 offset_left = 56.0
 offset_top = 47.0

@@ -1,10 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://d1detbl06okpp"]
+[gd_scene format=3 uid="uid://d1detbl06okpp"]
 
 [ext_resource type="Texture2D" uid="uid://dfctxwi27maon" path="res://background/desert/desert_sky.png" id="6_myfqb"]
 
-[node name="level_0" type="Node2D"]
+[node name="level_0" type="Node2D" unique_id=1742527863]
 
-[node name="DesertSky" type="Sprite2D" parent="."]
+[node name="DesertSky" type="Sprite2D" parent="." unique_id=1095350366]
 z_index = -5
 texture_filter = 1
 scale = Vector2(2, 2)

@@ -1,10 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://hwyxl2h35yr6"]
+[gd_scene format=3 uid="uid://hwyxl2h35yr6"]
 
 [ext_resource type="Texture2D" uid="uid://c15eihgwk65rb" path="res://background/desert/desert_mountain.png" id="5_uq67n"]
 
-[node name="level_0" type="Node2D"]
+[node name="level_0" type="Node2D" unique_id=158206366]
 
-[node name="DesertMountain" type="Sprite2D" parent="."]
+[node name="DesertMountain" type="Sprite2D" parent="." unique_id=1131950376]
 z_index = -2
 texture_filter = 1
 scale = Vector2(2, 2)
